@@ -1,11 +1,19 @@
-<div align="center">
+# ZYD TV — الموقع الرسمي
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+صفحة هبوط وتحميل عصرية متوافقة مع الهواتف والتلفاز الذكي لتطبيق **ZYD TV** لمشاهدة الأفلام والمسلسلات والأنمي مجاناً بدون إعلانات عبر **65 مصدراً متكاملاً**.
 
-  <h1>Built with AI Studio</h2>
+## تخصيص روابط التطبيق
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+قبل نشر الموقع، عدّل القيم التالية في ملف `src/config/appConfig.ts`:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- `apkDownloadUrl`: رابط ملف APK المباشر (مثلاً من GitHub Releases).
+- `downloaderCode`: كود تطبيق Downloader لأجهزة Android TV و Fire TV.
+- `shortDownloadUrl`: رابط موقعك على GitHub Pages.
+- `version` و `fileSize` و `releaseDate`: تفاصيل الإصدار الحالي.
 
-</div>
+## النشر المجاني على GitHub Pages
+
+1. ارفع المشروع إلى مستودع جديد على GitHub.
+2. افتح إعدادات المستودع: **Settings → Pages**.
+3. تحت **Build and deployment** اختر المصدر: **GitHub Actions**.
+4. سيتم بناء الموقع ونشره تلقائياً عبر ملف `.github/workflows/deploy.yml` على رابط مجاني بالشكل `https://USERNAME.github.io/REPO_NAME/`.

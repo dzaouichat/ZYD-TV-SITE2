@@ -1,0 +1,6 @@
+{
+  "name": "ZYD TV",
+  "description": "الصفحة الرسمية لتطبيق ZYD TV لمشاهدة الأفلام والمسلسلات والأنمي مجاناً بدون إعلانات عبر 65 مصدراً متكاملاً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
